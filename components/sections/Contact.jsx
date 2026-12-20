@@ -157,7 +157,7 @@ const Contact = ({ onNavigate }) => {
    };
 
    return (
-      <section className="grid min-h-[calc(100vh-180px)] items-center max-sm:px-2 pointer-events-auto">
+      <section id="contact" className="grid min-h-[calc(100vh-180px)] items-center max-sm:px-2 pointer-events-auto">
          <div className="mx-auto w-full max-w-[720px]">
             <SectionHeader
                title="Contact"

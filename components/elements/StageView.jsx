@@ -2,14 +2,14 @@ import React, {useLayoutEffect, useRef} from "react";
 import gsap from "gsap";
 import Hero from "@/components/sections/Hero";
 import Work from "@/components/sections/Work";
-import Blog from "@/components/sections/Blog";
+import Services from "@/components/sections/Services";
 import About from "@/components/sections/About";
 import Contact from "@/components/sections/Contact";
 
 const SECTIONS = {
    home: Hero,
    work: Work,
-   blog: Blog,
+   services: Services,
    about: About,
    contact: Contact,
 };

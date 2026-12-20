@@ -23,8 +23,8 @@ const montserrat = Montserrat({
 });
 
 export const metadata = {
-   title: "BRODEVS STUDIOS | Web Design, Development & Creative Digital",
-   description: "BRODEVS STUDIOS designs and builds distinctive websites and digital experiences. Explore our web design, development, and creative digital services.",
+   title: "BRODEVS STUDIOS | Digital Services",
+   description: "Explore BRODEVS STUDIOS services: UI/UX design, web design and development, e-commerce, 3D experiences, AI automation, CMS, integrations, SEO, and ongoing support.",
    applicationName: "BRODEVS STUDIOS",
    icons: { icon: "/favicon.svg", shortcut: "/favicon.svg", apple: "/favicon.svg" },
 };

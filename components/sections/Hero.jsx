@@ -7,7 +7,7 @@ import {FontStyle} from "@/lib/Fonts";
 
 const NAV_ITEMS = [
    { key: "work", label: "Work" },
-   { key: "blog", label: "Blog" },
+   { key: "services", label: "Services" },
    { key: "about", label: "About" },
    { key: "contact", label: "Contact" },
 ];
@@ -110,7 +110,7 @@ const Hero = ({ onNavigate, onLogoReady }) => {
 
       const directionMap = {
          work: "start",
-         blog: "end",
+         services: "end",
          about: "center",
          contact: "edges",
       };
